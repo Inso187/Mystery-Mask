@@ -1,0 +1,6 @@
+name: Masks
+version: 1.0
+main: me.sin.masks.Main
+author: Sin
+commands:
+  mmm:

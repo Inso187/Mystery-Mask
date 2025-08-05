@@ -1,0 +1,176 @@
+#
+# Placeholders in plugin messages
+# Format: placeholder - information
+#
+# {player} - Return the player name
+# {mask} - Return the mask name
+# {prize} - Return the prize name
+#
+
+Config:
+  #Permission to use the give command
+  adminPermission: "mask.admin"
+
+Messages:
+  notHasPermission:
+    - "&c&l(!) &cYou do not have permission!"
+  argsEmpty:
+    - "&cUse: /mmm give (Player) (Mask) (Amount)"
+  playerNotFound:
+    - "&c&l(!) &cThis player is offline or do not exists"
+  maskNotFound:
+    - "&c&l(!) &cThis mask does not exists"
+  onlyNumbers:
+    - "&c&l(!) &cUse only numbers"
+  sentMaskMessage:
+    - "&d&l(!) &dYou gave &n{player}&d a &f{mask}&d!"
+  receiveMessage:
+    - "&d&l(!) &dYou received a &n{mask}&d!"
+  openingMessage:
+    - "&d&l(!) &dYou are unveiling a &n{mask}&d!"
+  maskOpenMessage:
+    - "&d&l(!) &dYou unveiled a &n{prize}&d!"
+
+Masks:
+  mystery:
+    name: "&d&lMystery Mob Mask I &7(Right Click)"
+    lore:
+      - "&7Said to be the &nRemains&7 of a &nGeneral&7, this"
+      - "&7&nMysterious Mask&7 can provide many &nDeadly&7"
+      - "&7&nAbilities&7 once it has been &nRevealed&7!"
+      - "&r"
+      - "&dMob Mask Information:"
+      - "&d&l * &7Mob Mask Type: &d&k123asdp"
+      - "&d&l * &7Mob Mask Tier: &dBasic"
+      - "&d&l * &7Mob Mask Level: &dI"
+      - "&r"
+      - "&d&l(!) &dRight-Click onto a &nCauldron&d to &nReveal&d!"
+    id: "SKULL_ITEM"
+    data: 3
+    #
+    # For the texture, use the full texture link.
+    # You can also use nicks instead of the link
+    #
+    texture: "https://textures.minecraft.net/texture/badc048a7ce78f7dad72a07da27d85c0916881e5522eeed1e3daf217a38c1a"
+    delayToPrize: 3 # In seconds
+    prizes:
+      pig1:
+        name: "&d&lPig Mask I"
+        commands:
+          - "hh mask {player} pig 1"
+      pig2:
+        name: "&d&lPig Mask II"
+        commands:
+          - "hh mask {player} pig 2"
+      pig3:
+        name: "&d&lPig Mask III"
+        commands:
+          - "hh mask {player} pig 3"
+      pig4:
+        name: "&d&lPig Mask IV"
+        commands:
+          - "hh mask {player} pig 4"
+      pig5:
+        name: "&d&lPig Mask V"
+        commands:
+          - "hh mask {player} pig 5"
+      wolf1:
+        name: "&d&lWolf Mask I"
+        commands:
+          - "hh mask {player} wolf 1"
+      wolf2:
+        name: "&d&lWolf Mask II"
+        commands:
+          - "hh mask {player} wolf 2"
+      wolf3:
+        name: "&d&lWolf Mask III"
+        commands:
+          - "hh mask {player} wolf 3"
+      wolf4:
+        name: "&d&lWolf Mask IV"
+        commands:
+          - "hh mask {player} wolf 4"
+      wolf5:
+        name: "&d&lWolf Mask V"
+        commands:
+          - "hh mask {player} wolf 5"
+      ocelot1:
+        name: "&d&lOcelot Mask I"
+        commands:
+          - "hh mask {player} ocelot 1"
+      ocelot2:
+        name: "&d&lOcelot Mask II"
+        commands:
+          - "hh mask {player} ocelot 2"
+      ocelot3:
+        name: "&d&lOcelot Mask III"
+        commands:
+          - "hh mask {player} ocelot 3"
+      ocelot4:
+        name: "&d&lOcelot Mask IV"
+        commands:
+          - "hh mask {player} ocelot 4"
+      ocelot5:
+        name: "&d&lOcelot Mask V"
+        commands:
+          - "hh mask {player} ocelot 5"
+      rabbit1:
+        name: "&d&lRabbit Mask I"
+        commands:
+          - "hh mask {player} rabbit 1"
+      rabbit2:
+        name: "&d&lRabbit Mask II"
+        commands:
+          - "hh mask {player} rabbit 2"
+      rabbit3:
+        name: "&d&lRabbit Mask III"
+        commands:
+          - "hh mask {player} rabbit 3"
+      rabbit4:
+        name: "&d&lRabbit Mask IV"
+        commands:
+          - "hh mask {player} rabbit 4"
+      rabbit5:
+        name: "&d&lRabbit Mask V"
+        commands:
+          - "hh mask {player} rabbit 5"
+      sheep1:
+        name: "&d&lSheep Mask I"
+        commands:
+          - "hh mask {player} sheep 1"
+      sheep2:
+        name: "&d&lSheep Mask II"
+        commands:
+          - "hh mask {player} sheep 2"
+      sheep3:
+        name: "&d&lSheep Mask III"
+        commands:
+          - "hh mask {player} sheep 3"
+      sheep4:
+        name: "&d&lSheep Mask IV"
+        commands:
+          - "hh mask {player} sheep 4"
+      sheep5:
+        name: "&d&lSheep Mask V"
+        commands:
+          - "hh mask {player} sheep 5"
+      cow1:
+        name: "&d&lCow Mask I"
+        commands:
+          - "hh mask {player} cow 1"
+      cow2:
+        name: "&d&lCow Mask II"
+        commands:
+          - "hh mask {player} cow 2"
+      cow3:
+        name: "&d&lCow Mask III"
+        commands:
+          - "hh mask {player} cow 3"
+      cow4:
+        name: "&d&lCow Mask IV"
+        commands:
+          - "hh mask {player} cow 4"
+      cow5:
+        name: "&d&lCow Mask V"
+        commands:
+          - "hh mask {player} cow 5"
